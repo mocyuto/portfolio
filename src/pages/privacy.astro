@@ -1,0 +1,64 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const headingClass = 'text-xl font-bold text-text-primary mb-4 pb-2 border-b border-border';
+const linkClass = 'text-accent-dark underline hover:no-underline';
+---
+
+<Layout title="プライバシーポリシー - Yuto Suzuki">
+  <main class="min-h-screen bg-surface-muted text-text-primary px-4 py-10 sm:px-6 sm:py-20">
+    <div class="max-w-3xl mx-auto">
+      <a href="/" class="text-accent hover:underline mb-4 inline-block text-sm">← トップに戻る</a>
+
+      <article class="bg-white rounded-2xl border border-border shadow-sm px-6 py-8 sm:px-10 sm:py-12">
+        <h1 class="text-2xl sm:text-3xl font-bold mb-8">プライバシーポリシー</h1>
+
+        <div class="space-y-8 text-text-secondary leading-relaxed">
+          <section>
+            <h2 class={headingClass}>アクセス解析とCookie</h2>
+            <p>
+              このサイトでは、Googleのアクセス解析ツール「Google Analytics」を使用しています。Google Analyticsは、訪問者を区別するためのランダムな識別子をCookieに保存し、次のような情報を収集します。
+            </p>
+            <ul class="list-disc pl-5 mt-4 space-y-1">
+              <li>閲覧したページのURLと日時、参照元のURL</li>
+              <li>スクロールや外部リンクのクリックなど、ページ上の操作</li>
+              <li>ブラウザや端末の種類、画面サイズ、言語</li>
+              <li>IPアドレスから推定したおおよその地域（IPアドレス自体はGoogle Analyticsに保存されません）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class={headingClass}>利用目的</h2>
+            <p>収集した情報は、アクセス状況の把握とサイトの改善のために使用します。</p>
+          </section>
+
+          <section>
+            <h2 class={headingClass}>Googleによる情報の取り扱い</h2>
+            <p>
+              収集した情報はGoogleに送信され、Googleのプライバシーポリシーに基づいて処理されます。詳しくは「<a
+                href="https://policies.google.com/technologies/partner-sites?hl=ja"
+                target="_blank"
+                rel="noopener noreferrer"
+                class={linkClass}>Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a
+              >」をご覧ください。
+            </p>
+          </section>
+
+          <section>
+            <h2 class={headingClass}>計測を拒否する方法</h2>
+            <p>
+              Googleが提供する<a
+                href="https://tools.google.com/dlpage/gaoptout?hl=ja"
+                target="_blank"
+                rel="noopener noreferrer"
+                class={linkClass}>Google Analytics オプトアウト アドオン</a
+              >をブラウザに追加すると、Google Analyticsによる計測を停止できます。なお、保存されたCookieは、ブラウザの設定から削除できます。
+            </p>
+          </section>
+        </div>
+
+        <p class="mt-10 text-sm text-text-secondary">制定日：2026年12月26日</p>
+      </article>
+    </div>
+  </main>
+</Layout>
