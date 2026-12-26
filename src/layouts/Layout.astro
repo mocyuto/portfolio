@@ -13,6 +13,19 @@ const { title } = Astro.props;
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    {/* Google Analytics（本番ビルドのみ） */}
+    {import.meta.env.PROD && (
+      <>
+        <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-S030MF08DC"></script>
+        <script is:inline>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'G-S030MF08DC');
+        </script>
+      </>
+    )}
     <title>{title}</title>
     <meta name="description" content="Yuto Suzuki - Backend Engineer & Engineering Manager" />
     <meta property="og:title" content={title} />
