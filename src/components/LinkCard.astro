@@ -1,0 +1,21 @@
+---
+import { Icon } from 'astro-icon/components';
+
+export interface Props {
+  href: string;
+  icon: string;
+  title: string;
+  description: string;
+  heading?: 'h2' | 'h3';
+}
+
+const { href, icon, title, description, heading: Heading = 'h3' } = Astro.props;
+---
+
+<a href={href} class="group block bg-gradient-to-br from-white to-slate-50/50 rounded-xl border border-border p-6 shadow-sm hover:shadow-lg hover:border-accent/30 transition-all">
+  <div class="w-12 h-12 rounded-lg bg-accent-light flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
+    <Icon name={icon} class="w-6 h-6 text-accent group-hover:text-white" />
+  </div>
+  <Heading class="text-lg font-semibold text-text-primary mb-1 group-hover:text-accent transition-colors">{title}</Heading>
+  <p class="text-text-secondary text-sm">{description}</p>
+</a>

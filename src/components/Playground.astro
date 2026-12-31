@@ -1,44 +1,27 @@
 ---
-import { Icon } from 'astro-icon/components';
+import LinkCard from './LinkCard.astro';
 ---
 
 <section id="playground" class="py-20 px-6 bg-surface-muted">
   <div class="max-w-5xl mx-auto">
     <h2 class="text-3xl font-bold text-text-primary mb-4">Playground</h2>
-    <p class="text-text-secondary mb-10">個人開発のゲームやツールなど、色々なものを置いています。</p>
+    <p class="text-text-secondary mb-10">
+      個人開発のツールなど、色々なものを置いています。ゲームは<a href="/games" class="text-accent-dark underline hover:no-underline">Games</a>にあります。
+    </p>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <a href="/games/tetris/" class="group block bg-gradient-to-br from-white to-slate-50/50 rounded-xl border border-border p-6 shadow-sm hover:shadow-lg hover:border-accent/30 transition-all">
-        <div class="w-12 h-12 rounded-lg bg-accent-light flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
-          <Icon name="mdi:gamepad-variant" class="w-6 h-6 text-accent group-hover:text-white" />
-        </div>
-        <h3 class="text-lg font-semibold text-text-primary mb-1 group-hover:text-accent transition-colors">Tetris</h3>
-        <p class="text-text-secondary text-sm">クラシックなテトリスゲーム</p>
-      </a>
-
-      <a href="/games/cat-runaway/" class="group block bg-gradient-to-br from-white to-slate-50/50 rounded-xl border border-border p-6 shadow-sm hover:shadow-lg hover:border-accent/30 transition-all">
-        <div class="w-12 h-12 rounded-lg bg-accent-light flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
-          <Icon name="mdi:cat" class="w-6 h-6 text-accent group-hover:text-white" />
-        </div>
-        <h3 class="text-lg font-semibold text-text-primary mb-1 group-hover:text-accent transition-colors">おふろはイヤ！</h3>
-        <p class="text-text-secondary text-sm">猫になって飼い主から逃げる3Dゲーム(PC向け)</p>
-      </a>
-
-      <a href="/playground/team-shuffle" class="group block bg-gradient-to-br from-white to-slate-50/50 rounded-xl border border-border p-6 shadow-sm hover:shadow-lg hover:border-accent/30 transition-all">
-        <div class="w-12 h-12 rounded-lg bg-accent-light flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
-          <Icon name="mdi:shuffle-variant" class="w-6 h-6 text-accent group-hover:text-white" />
-        </div>
-        <h3 class="text-lg font-semibold text-text-primary mb-1 group-hover:text-accent transition-colors">Team Shuffle</h3>
-        <p class="text-text-secondary text-sm">全通りのチーム組み合わせをランダム表示</p>
-      </a>
-
-      <a href="/playground/tennis-score-counter" class="group block bg-gradient-to-br from-white to-slate-50/50 rounded-xl border border-border p-6 shadow-sm hover:shadow-lg hover:border-accent/30 transition-all">
-        <div class="w-12 h-12 rounded-lg bg-accent-light flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
-          <Icon name="mdi:tennis" class="w-6 h-6 text-accent group-hover:text-white" />
-        </div>
-        <h3 class="text-lg font-semibold text-text-primary mb-1 group-hover:text-accent transition-colors">Tennis Score Counter</h3>
-        <p class="text-text-secondary text-sm">Garminウォッチ向けテニススコア記録ウィジェット</p>
-      </a>
+      <LinkCard
+        href="/playground/team-shuffle"
+        icon="mdi:shuffle-variant"
+        title="Team Shuffle"
+        description="全通りのチーム組み合わせをランダム表示"
+      />
+      <LinkCard
+        href="/playground/tennis-score-counter"
+        icon="mdi:tennis"
+        title="Tennis Score Counter"
+        description="Garminウォッチ向けテニススコア記録ウィジェット"
+      />
     </div>
   </div>
 </section>
