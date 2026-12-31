@@ -1,0 +1,40 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import LinkCard from '../../components/LinkCard.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout title="Games - Yuto Suzuki">
+  <main class="min-h-screen bg-surface-muted text-text-primary px-6 py-10 sm:py-20">
+    <div class="max-w-5xl mx-auto">
+      <a href="/" class="text-accent hover:underline mb-4 inline-block text-sm">← トップに戻る</a>
+      <h1 class="text-3xl font-bold mb-4">Games</h1>
+      <p class="text-text-secondary mb-10">ブラウザで遊べる個人開発のゲームです。</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <LinkCard
+          heading="h2"
+          href="https://mocyuto.github.io/tennis-game/"
+          icon="mdi:tennis-ball"
+          title="テニスゲーム"
+          description="レベルを上げて強くなる3DテニスRPG。オンライン対戦も可能"
+        />
+        <LinkCard
+          heading="h2"
+          href="/games/cat-runaway/"
+          icon="mdi:cat"
+          title="おふろはイヤ！"
+          description="猫になって飼い主から逃げる3Dゲーム(PC向け)"
+        />
+        <LinkCard
+          heading="h2"
+          href="/games/tetris/"
+          icon="mdi:gamepad-variant"
+          title="Tetris"
+          description="クラシックなテトリスゲーム"
+        />
+      </div>
+    </div>
+  </main>
+  <Footer />
+</Layout>
